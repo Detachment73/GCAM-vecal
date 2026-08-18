@@ -14,8 +14,19 @@ The modified A54.globaltranTech_shrwt_revised.csv should be placed in inst/extda
 This folder contains all the CSV files used by the scripts.The modified A54.globaltranTech_shrwt_revised.csv should be placed in inst/extdata/energy/.
 
 ## License
-This project is licensed under the MIT License. See the LICENSE file for details.
+This work is distributed under the **Educational Community License, Version 2.0 (ECL‑2.0)**, consistent with the upstream GCAM‑data project.
+See the [LICENSE](LICENSE) file for full license terms.
 
 ## Citation
-If you use this code or data in your research, please cite:
-[Ning Wang(s)]. (2026). gcam-china-vehicle-calibration. GitHub repository: https://github.com/your-repo-url
+
+If you use this code in your research, please cite:
+
+```bibtex
+@misc{huang2026gcamchinavehiclecalib,
+  author = {Liang Huang},
+  title = {GCAM‑China‑vehicle‑calibration: Road transport calibration for GCAM‑China},
+  year = {2026},
+  publisher = {GitHub},
+  howpublished = {\url{https://github.com/Detachment73/GCAM‑China‑vehicle‑calibration}},
+  license = {ECL‑2.0}
+}
