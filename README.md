@@ -1,5 +1,9 @@
 # Repository for GCAM-China-vehicle-calibration
 This repository provides calibration of China's road mobile source vehicle stock for the year 2021, including different vehicle types. It also calibrates provincial shares.
+> ⚠️ Notice
+>
+> The code in this repository is **not yet ready for public use**, as the associated paper has not been published.
+> If you require access to the code, please send an email to detachment73@outlook.com.
 ## File Descriptions
 The Repository should be placed in gcamdata/
 ### code
