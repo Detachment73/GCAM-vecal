@@ -23,7 +23,7 @@ If you use this code in your research, please cite:
 
 ```bibtex
 @misc{huang2026gcamchinavehiclecalib,
-  author = {Liang Huang},
+  author = {Ning Wang},
   title = {GCAM‑China‑vehicle‑calibration: Road transport calibration for GCAM‑China},
   year = {2026},
   publisher = {GitHub},
