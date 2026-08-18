@@ -22,10 +22,10 @@ See the [LICENSE](LICENSE) file for full license terms.
 
 ## Citation
 
-> If you use this code in your research, please cite:
+If you use this code in your research, please cite:
 
-> ```bibtex
-> @misc{huang2026gcamchinavehiclecalib,
+```bibtex
+ @misc{huang2026gcamchinavehiclecalib,
   author = {Ning Wang},
   title = {GCAM-China-vehicle-calibration: Road transport calibration for GCAM‑China},
   year = {2026},
