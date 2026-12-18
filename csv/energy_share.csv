@@ -1,0 +1,44 @@
+﻿# File: energy_share.csv
+# Title: road transport energy share and intensity by vehicle type and technology
+# Units: Various
+# Column types: ccccnn
+# ----------
+rev.mode,rev_size.class,UCD_technology,minicam.energy.input,share,intensity
+LDV_2W_3W,2W and 3W,BEV,elect_td_trn,3.54E-06,0.281767802
+LDV_2W_3W,2W and 3W,LA-BEV,elect_td_trn,0.336150594,0.14
+LDV_2W_3W,2W and 3W,Liquids,refined liquids enduse,0.663845862,0.948188946
+Bus,All,BEV,elect_td_trn,0.192017211,2.897462522
+Bus,All,FCEV,H2 retail dispensing,0,3.378711154
+Bus,All,Hybrid Liquids,refined liquids enduse,0,7.076253908
+Bus,All,Liquids,refined liquids enduse,0.60310624,7.947623338
+Bus,All,NG,delivered gas,0.204876549,8.742379528
+LDV_4W,Car,BEV,elect_td_trn,0.022872487,0.629657349
+LDV_4W,Car,FCEV,H2 retail dispensing,0.00E+00,0.929011595
+LDV_4W,Car,Hybrid Liquids,refined liquids enduse,0,1.665494477
+LDV_4W,Car,Liquids,refined liquids enduse,0.865670879,2.140254283
+LDV_4W,Car,NG,delivered gas,0.111456634,2.171513193
+Truck,Heavy truck,BEV,elect_td_trn,0.0024552,4.547727329
+Truck,Heavy truck,FCEV,H2 retail dispensing,0.00E+00,7.459756981
+Truck,Heavy truck,Hybrid Liquids,refined liquids enduse,0,8.04659293
+Truck,Heavy truck,Liquids,refined liquids enduse,0.9975448,8.566732539
+Truck,Heavy truck,NG,delivered gas,0,10.476
+LDV_4W,Large Car and Truck,BEV,elect_td_trn,0.022872487,0.813093589
+LDV_4W,Large Car and Truck,FCEV,H2 retail dispensing,0.00E+00,1.157969689
+LDV_4W,Large Car and Truck,Hybrid Liquids,refined liquids enduse,0,2.109381316
+LDV_4W,Large Car and Truck,Liquids,refined liquids enduse,0.977127033,2.71057931
+LDV_4W,Large Car and Truck,NG,delivered gas,4.80E-07,2.750138945
+Truck,Light truck,BEV,elect_td_trn,0.0024552,0.409967174
+Truck,Light truck,FCEV,H2 retail dispensing,0.00E+00,0.651957041
+Truck,Light truck,Hybrid Liquids,refined liquids enduse,0,1.294381276
+Truck,Light truck,Liquids,refined liquids enduse,0.997518523,1.449751926
+Truck,Light truck,NG,delivered gas,2.63E-05,1.749485732
+Truck,Medium truck,BEV,elect_td_trn,0.0024552,2.233204027
+Truck,Medium truck,FCEV,H2 retail dispensing,0.00E+00,3.528659146
+Truck,Medium truck,Hybrid Liquids,refined liquids enduse,0,6.260319167
+Truck,Medium truck,Liquids,refined liquids enduse,0.9975448,6.665003889
+Truck,Medium truck,NG,delivered gas,0,8.1504
+LDV_4W,Mini Car,BEV,elect_td_trn,0.022872487,0.594852061
+LDV_4W,Mini Car,FCEV,H2 retail dispensing,0.00E+00,0.965308072
+LDV_4W,Mini Car,Hybrid Liquids,refined liquids enduse,0,1.553046798
+LDV_4W,Mini Car,Liquids,refined liquids enduse,0.668295337,1.995645918
+LDV_4W,Mini Car,NG,delivered gas,0.308832176,2.024787901

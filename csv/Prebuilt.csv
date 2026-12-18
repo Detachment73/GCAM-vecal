@@ -1,0 +1,10 @@
+# File: Prebuilt.csv
+# Title: Prebuilt energy inputs by L101.en_bal_EJ_R_Si_Fi_Yh_full
+# Units: EJ
+# Column types: ccn
+# ----------
+minicam.energy.input,fuel,value
+delivered gas,gas,1.11230392
+elect_td_trn,electricity,0.16706326
+H2 retail dispensing,hydrogen,0
+refined liquids enduse,refined liquids,10.33674096

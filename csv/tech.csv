@@ -1,0 +1,25 @@
+﻿# File: tech.csv
+# Title: technology responding to various sectors and modes
+# Units: NA
+# Column types: cccccccc
+# ----------
+iso,UCD_sector,mode,size.class,UCD_category,rev.mode,rev_size.class,sce
+chn,Passenger,Air Domestic,All,trn_air,Air Domestic,All,CORE
+chn,Passenger,Air International,All,trn_air,Air International,All,CORE
+chn,Passenger,Bus,Light Bus,trn_road and rail,Bus,All,CORE
+chn,Passenger,Bus,Heavy Bus,trn_road and rail,Bus,All,CORE
+chn,Passenger,HSR,All,trn_road and rail,HSR,All,CORE
+chn,Passenger,LDV_2W,Motorcycle (50-250cc),trn_road and rail,LDV_2W_3W,2W and 3W,CORE
+chn,Passenger,LDV_3W,Three-Wheeler,trn_road and rail,LDV_2W_3W,2W and 3W,CORE
+chn,Passenger,LDV_4W,Mini Car,trn_road and rail,LDV_4W,Mini Car,CORE
+chn,Passenger,LDV_4W,Subcompact Car,trn_road and rail,LDV_4W,Car,CORE
+chn,Passenger,LDV_4W,Compact Car,trn_road and rail,LDV_4W,Car,CORE
+chn,Passenger,LDV_4W,Large Car and SUV,trn_road and rail,LDV_4W,Large Car and Truck,CORE
+chn,Freight,Rail,All,trn_road and rail,Rail,All,CORE
+chn,Passenger,Rail,All,trn_road and rail,Rail,All,CORE
+chn,Freight,Ship Domestic,All,trn_domestic ship,Ship Domestic,All,CORE
+chn,Freight,Ship International,All,trn_international ship,Ship International,All,CORE
+chn,Freight,Truck,3W Rural,trn_road and rail,Truck,Light truck,CORE
+chn,Freight,Truck,Truck (0-6t),trn_road and rail,Truck,Light truck,CORE
+chn,Freight,Truck,Truck (6-14t),trn_road and rail,Truck,Medium truck,CORE
+chn,Freight,Truck,Truck (>14t),trn_road and rail,Truck,Heavy truck,CORE

@@ -1,0 +1,14 @@
+# File: stock.csv
+# Title: vehicle stock by NBS in china
+# Units: Million vehicles
+# Comments: The data is from the National Bureau of Statistics of China (NBS) and represents the vehicle stock in China;annual presents annual vkt;cal is calculated
+# ----------
+iso,rev.mode,rev_size.class,value,annual,cal
+chn,LDV_2W_3W,2W and 3W,93,12000,1.165435012
+chn,Bus,All,2.1847,60000,1.159122353
+chn,LDV_4W,Car,225.737512,21632,1.065232806
+chn,Truck,Heavy truck,9.0706,75000,1.059834365
+chn,LDV_4W,Large Car and Truck,30.782388,19650,1.072090399
+chn,Truck,Light truck,22.5546,30000,1.061602337
+chn,Truck,Medium truck,0.9587,35000,1.059127949
+chn,LDV_4W,Mini Car,1.4538,21932,1.065832341

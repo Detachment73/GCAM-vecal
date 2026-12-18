@@ -1,0 +1,82 @@
+# File: L154.transport_cal_china_split_check.csv
+# Title: Intermediate check file for transport split
+# Source: combined road and non-road with UCD values
+# Units: mixed
+# Column types: ccccnccccccccnn
+# ----------
+rev.mode,size.class,UCD_technology,minicam.energy.input,value,UCD_sector,iso,mode,UCD_category,rev_size.class,sce,UCD_fuel,fuel,UCD_value,UCD_share
+Air Domestic,All,BEV,elect_td_trn,0.0,Passenger,chn,Air Domestic,trn_air,All,CORE,Electricity,electricity,0.0,0.0
+Air Domestic,All,Hydrogen,H2 wholesale dispensing,0.0,Passenger,chn,Air Domestic,trn_air,All,CORE,Hydrogen,hydrogen,0.0,0.0
+Air Domestic,All,Liquids,refined liquids enduse,1.21088422,Passenger,chn,Air Domestic,trn_air,All,CORE,Liquids,refined liquids,1.3996728200000002,0.8651194784221072
+Air International,All,BEV,elect_td_trn,0.0,Passenger,chn,Air International,trn_air,All,CORE,Electricity,electricity,0.0,0.0
+Air International,All,Hydrogen,H2 wholesale dispensing,0.0,Passenger,chn,Air International,trn_air,All,CORE,Hydrogen,hydrogen,0.0,0.0
+Air International,All,Liquids,refined liquids enduse,0.1887886,Passenger,chn,Air International,trn_air,All,CORE,Liquids,refined liquids,1.3996728200000002,0.13488052157789274
+Bus,Heavy Bus,BEV,elect_td_trn,0.02536013606680947,Passenger,chn,Bus,trn_road and rail,All,CORE,Electricity,electricity,0.641367403625991,0.039540731136997506
+Bus,Heavy Bus,FCEV,H2 retail dispensing,0.0,Passenger,chn,Bus,trn_road and rail,All,CORE,Hydrogen,hydrogen,0.0,0.0
+Bus,Heavy Bus,Hybrid Liquids,refined liquids enduse,0.0,Passenger,chn,Bus,trn_road and rail,All,CORE,Liquids,refined liquids,20.499298870477777,0.0
+Bus,Heavy Bus,Liquids,refined liquids enduse,0.4549723861063666,Passenger,chn,Bus,trn_road and rail,All,CORE,Liquids,refined liquids,20.499298870477777,0.022194534017043802
+Bus,Heavy Bus,NG,delivered gas,0.21748012443486048,Passenger,chn,Bus,trn_road and rail,All,CORE,Natural Gas,gas,1.5523898801330676,0.1400937530050238
+Bus,Light Bus,BEV,elect_td_trn,0.05917365082255543,Passenger,chn,Bus,trn_road and rail,All,CORE,Electricity,electricity,0.641367403625991,0.09226170598632752
+Bus,Light Bus,FCEV,H2 retail dispensing,0.0,Passenger,chn,Bus,trn_road and rail,All,CORE,Hydrogen,hydrogen,0.0,0.0
+Bus,Light Bus,Hybrid Liquids,refined liquids enduse,0.0,Passenger,chn,Bus,trn_road and rail,All,CORE,Liquids,refined liquids,20.499298870477777,0.0
+Bus,Light Bus,Liquids,refined liquids enduse,0.27331609053471834,Passenger,chn,Bus,trn_road and rail,All,CORE,Liquids,refined liquids,20.499298870477777,0.013332948227236036
+Bus,Light Bus,NG,delivered gas,0.05466104492799683,Passenger,chn,Bus,trn_road and rail,All,CORE,Natural Gas,gas,1.5523898801330676,0.035210900062883306
+HSR,All,Electric,elect_td_trn,0.0,Passenger,chn,HSR,trn_road and rail,All,CORE,Electricity,electricity,0.641367403625991,0.0
+LDV_2W_3W,Motorcycle (50-250cc),BEV,elect_td_trn,1.2973193082545715e-06,Passenger,chn,LDV_2W,trn_road and rail,2W and 3W,CORE,Electricity,electricity,0.641367403625991,2.0227396979019135e-06
+LDV_2W_3W,Motorcycle (50-250cc),LA-BEV,elect_td_trn,0.0612088435633152,Passenger,chn,LDV_2W,trn_road and rail,2W and 3W,CORE,Electricity,electricity,0.641367403625991,0.09543491486668805
+LDV_2W_3W,Motorcycle (50-250cc),Liquids,refined liquids enduse,0.8071109672998344,Passenger,chn,LDV_2W,trn_road and rail,2W and 3W,CORE,Liquids,refined liquids,20.499298870477777,0.03937261329762851
+LDV_2W_3W,Three-Wheeler,BEV,elect_td_trn,0.0,Passenger,chn,LDV_3W,trn_road and rail,2W and 3W,CORE,Electricity,electricity,0.641367403625991,0.0
+LDV_2W_3W,Three-Wheeler,Liquids,refined liquids enduse,0.01156943840011583,Passenger,chn,LDV_3W,trn_road and rail,2W and 3W,CORE,Liquids,refined liquids,20.499298870477777,0.0005643821514684899
+LDV_4W,Compact Car,BEV,elect_td_trn,0.05243975419362301,Passenger,chn,LDV_4W,trn_road and rail,Car,CORE,Electricity,electricity,0.641367403625991,0.08176242493328036
+LDV_4W,Compact Car,FCEV,H2 retail dispensing,0.0,Passenger,chn,LDV_4W,trn_road and rail,Car,CORE,Hydrogen,hydrogen,0.0,0.0
+LDV_4W,Compact Car,Hybrid Liquids,refined liquids enduse,0.0,Passenger,chn,LDV_4W,trn_road and rail,Car,CORE,Liquids,refined liquids,20.499298870477777,0.0
+LDV_4W,Compact Car,Liquids,refined liquids enduse,6.014676344060137,Passenger,chn,LDV_4W,trn_road and rail,Car,CORE,Liquids,refined liquids,20.499298870477777,0.2934088810579868
+LDV_4W,Compact Car,NG,delivered gas,0.881274850908842,Passenger,chn,LDV_4W,trn_road and rail,Car,CORE,Natural Gas,gas,1.5523898801330676,0.5676891238387234
+LDV_4W,Large Car and SUV,BEV,elect_td_trn,0.0120600801940188,Passenger,chn,LDV_4W,trn_road and rail,Large Car and Truck,CORE,Electricity,electricity,0.641367403625991,0.018803699916517043
+LDV_4W,Large Car and SUV,FCEV,H2 retail dispensing,0.0,Passenger,chn,LDV_4W,trn_road and rail,Large Car and Truck,CORE,Hydrogen,hydrogen,0.0,0.0
+LDV_4W,Large Car and SUV,Hybrid Liquids,refined liquids enduse,0.0,Passenger,chn,LDV_4W,trn_road and rail,Large Car and Truck,CORE,Liquids,refined liquids,20.499298870477777,0.0
+LDV_4W,Large Car and SUV,Liquids,refined liquids enduse,1.7175501117283547,Passenger,chn,LDV_4W,trn_road and rail,Large Car and Truck,CORE,Liquids,refined liquids,20.499298870477777,0.08378579787437988
+LDV_4W,Large Car and SUV,NG,delivered gas,8.560362247313258e-07,Passenger,chn,LDV_4W,trn_road and rail,Large Car and Truck,CORE,Natural Gas,gas,1.5523898801330676,5.514312066102545e-07
+LDV_4W,Mini Car,BEV,elect_td_trn,0.000462374799374,Passenger,chn,LDV_4W,trn_road and rail,Mini Car,CORE,Electricity,electricity,0.641367403625991,0.0007209203285978511
+LDV_4W,Mini Car,FCEV,H2 retail dispensing,0.0,Passenger,chn,LDV_4W,trn_road and rail,Mini Car,CORE,Hydrogen,hydrogen,0.0,0.0
+LDV_4W,Mini Car,Hybrid Liquids,refined liquids enduse,0.0,Passenger,chn,LDV_4W,trn_road and rail,Mini Car,CORE,Liquids,refined liquids,20.499298870477777,0.0
+LDV_4W,Mini Car,Liquids,refined liquids enduse,0.0453235286927101,Passenger,chn,LDV_4W,trn_road and rail,Mini Car,CORE,Liquids,refined liquids,20.499298870477777,0.002210979457350277
+LDV_4W,Mini Car,NG,delivered gas,0.0212507310223427,Passenger,chn,LDV_4W,trn_road and rail,Mini Car,CORE,Natural Gas,gas,1.5523898801330676,0.013689042484946585
+LDV_4W,Subcompact Car,BEV,elect_td_trn,0.022474180368695577,Passenger,chn,LDV_4W,trn_road and rail,Car,CORE,Electricity,electricity,0.641367403625991,0.035041039257120155
+LDV_4W,Subcompact Car,FCEV,H2 retail dispensing,0.0,Passenger,chn,LDV_4W,trn_road and rail,Car,CORE,Hydrogen,hydrogen,0.0,0.0
+LDV_4W,Subcompact Car,Hybrid Liquids,refined liquids enduse,0.0,Passenger,chn,LDV_4W,trn_road and rail,Car,CORE,Liquids,refined liquids,20.499298870477777,0.0
+LDV_4W,Subcompact Car,Liquids,refined liquids enduse,3.622795545210593,Passenger,chn,LDV_4W,trn_road and rail,Car,CORE,Liquids,refined liquids,20.499298870477777,0.17672777825723543
+LDV_4W,Subcompact Car,NG,delivered gas,0.3776892218180751,Passenger,chn,LDV_4W,trn_road and rail,Car,CORE,Natural Gas,gas,1.5523898801330676,0.2432953387880243
+Rail,All,BEV,elect_td_trn,0.0,Freight,chn,Rail,trn_road and rail,All,CORE,Electricity,electricity,0.641367403625991,0.0
+Rail,All,Coal,delivered coal,0.0,Freight,chn,Rail,trn_road and rail,All,CORE,Coal,coal,0.0,0.0
+Rail,All,Electric,elect_td_trn,0.326987528,Freight,chn,Rail,trn_road and rail,All,CORE,Electricity,electricity,0.641367403625991,0.5098287286684132
+Rail,All,Electric,elect_td_trn,0.072231292,Passenger,chn,Rail,trn_road and rail,All,CORE,Electricity,electricity,0.641367403625991,0.112620771794198
+Rail,All,FCEV,H2 wholesale dispensing,0.0,Freight,chn,Rail,trn_road and rail,All,CORE,Hydrogen,hydrogen,0.0,0.0
+Rail,All,Hybrid Liquids,refined liquids enduse,0.0,Freight,chn,Rail,trn_road and rail,All,CORE,Liquids,refined liquids,20.499298870477777,0.0
+Rail,All,Liquids,refined liquids enduse,0.094517011,Freight,chn,Rail,trn_road and rail,All,CORE,Liquids,refined liquids,20.499298870477777,0.0046107435965099955
+Rail,All,Liquids,refined liquids enduse,0.020932869,Passenger,chn,Rail,trn_road and rail,All,CORE,Liquids,refined liquids,20.499298870477777,0.0010211504857927914
+Ship Domestic,All,BEV,elect_td_trn,0.0,Freight,chn,Ship Domestic,trn_domestic ship,All,CORE,Electricity,electricity,0.0,0.0
+Ship Domestic,All,FCEV,H2 wholesale dispensing,0.0,Freight,chn,Ship Domestic,trn_domestic ship,All,CORE,Hydrogen,hydrogen,0.0,0.0
+Ship Domestic,All,Hybrid Liquids,refined liquids enduse,0.0,Freight,chn,Ship Domestic,trn_domestic ship,All,CORE,Liquids,refined liquids,1.05750918,0.0
+Ship Domestic,All,Liquids,refined liquids enduse,1.05750918,Freight,chn,Ship Domestic,trn_domestic ship,All,CORE,Liquids,refined liquids,1.05750918,1.0
+Ship International,All,BEV,elect_td_trn,0.0,Freight,chn,Ship International,trn_international ship,All,CORE,Electricity,electricity,0.0,0.0
+Ship International,All,FCEV,H2 wholesale dispensing,0.0,Freight,chn,Ship International,trn_international ship,All,CORE,Hydrogen,hydrogen,0.0,0.0
+Ship International,All,Hybrid Liquids,refined liquids enduse,0.0,Freight,chn,Ship International,trn_international ship,All,CORE,Liquids,refined liquids,1.128710442,0.0
+Ship International,All,Liquids,refined liquids enduse,1.128710442,Freight,chn,Ship International,trn_international ship,All,CORE,Liquids,refined liquids,1.128710442,1.0
+Truck,3W Rural,Liquids,refined liquids enduse,0.3443204756639742,Freight,chn,Truck,trn_road and rail,Light truck,CORE,Liquids,refined liquids,20.499298870477777,0.016796695235262414
+Truck,3W Rural,NG,delivered gas,3.3050984725839604e-05,Freight,chn,Truck,trn_road and rail,Light truck,CORE,Natural Gas,gas,1.5523898801330676,2.1290389192054345e-05
+Truck,Truck (0-6t),BEV,elect_td_trn,0.0007230264909354,Freight,chn,Truck,trn_road and rail,Light truck,CORE,Electricity,electricity,0.641367403625991,0.0011273202954308976
+Truck,Truck (0-6t),FCEV,H2 retail dispensing,0.0,Freight,chn,Truck,trn_road and rail,Light truck,CORE,Hydrogen,hydrogen,0.0,0.0
+Truck,Truck (0-6t),Hybrid Liquids,refined liquids enduse,0.0,Freight,chn,Truck,trn_road and rail,Light truck,CORE,Liquids,refined liquids,20.499298870477777,0.0
+Truck,Truck (0-6t),Liquids,refined liquids enduse,0.6944818500962563,Freight,chn,Truck,trn_road and rail,Light truck,CORE,Liquids,refined liquids,20.499298870477777,0.03387832210673408
+Truck,Truck (0-6t),NG,delivered gas,0.0,Freight,chn,Truck,trn_road and rail,Light truck,CORE,Natural Gas,gas,1.5523898801330676,0.0
+Truck,Truck (6-14t),BEV,elect_td_trn,0.0001948563118256,Freight,chn,Truck,trn_road and rail,Medium truck,CORE,Electricity,electricity,0.641367403625991,0.00030381386818845743
+Truck,Truck (6-14t),FCEV,H2 retail dispensing,0.0,Freight,chn,Truck,trn_road and rail,Medium truck,CORE,Hydrogen,hydrogen,0.0,0.0
+Truck,Truck (6-14t),Hybrid Liquids,refined liquids enduse,0.0,Freight,chn,Truck,trn_road and rail,Medium truck,CORE,Liquids,refined liquids,20.499298870477777,0.0
+Truck,Truck (6-14t),Liquids,refined liquids enduse,0.2362827498989082,Freight,chn,Truck,trn_road and rail,Medium truck,CORE,Liquids,refined liquids,20.499298870477777,0.011526382018811026
+Truck,Truck (6-14t),NG,delivered gas,0.0,Freight,chn,Truck,trn_road and rail,Medium truck,CORE,Natural Gas,gas,1.5523898801330676,0.0
+Truck,Truck (>14t),BEV,elect_td_trn,0.0080503834955302,Freight,chn,Truck,trn_road and rail,Heavy truck,CORE,Electricity,electricity,0.641367403625991,0.01255190620854303
+Truck,Truck (>14t),FCEV,H2 retail dispensing,0.0,Freight,chn,Truck,trn_road and rail,Heavy truck,CORE,Hydrogen,hydrogen,0.0,0.0
+Truck,Truck (>14t),Hybrid Liquids,refined liquids enduse,0.0,Freight,chn,Truck,trn_road and rail,Heavy truck,CORE,Liquids,refined liquids,20.499298870477777,0.0
+Truck,Truck (>14t),Liquids,refined liquids enduse,6.161449502785807,Freight,chn,Truck,trn_road and rail,Heavy truck,CORE,Liquids,refined liquids,20.499298870477777,0.30056879221656047
+Truck,Truck (>14t),NG,delivered gas,0.0,Freight,chn,Truck,trn_road and rail,Heavy truck,CORE,Natural Gas,gas,1.5523898801330676,0.0

@@ -1,0 +1,29 @@
+# File: asr.csv
+# Title: aviation shipping and rail energy use by L101.en_bal_EJ_ctry_Si_Fi_Yh_full
+# Units: EJ
+# Column types: cccccn
+# ----------
+UCD_sector,rev.mode,rev_size.class,UCD_technology,minicam.energy.input,value
+Passenger,Air Domestic,All,BEV,elect_td_trn,0
+Passenger,Air Domestic,All,Hydrogen,H2 wholesale dispensing,0
+Passenger,Air Domestic,All,Liquids,refined liquids enduse,1.21088422
+Freight,Ship Domestic,All,BEV,elect_td_trn,0
+Freight,Ship Domestic,All,FCEV,H2 wholesale dispensing,0
+Freight,Ship Domestic,All,Hybrid Liquids,refined liquids enduse,0
+Freight,Ship Domestic,All,Liquids,refined liquids enduse,1.05750918
+Freight,Rail,All,BEV,elect_td_trn,0
+Freight,Rail,All,Coal,delivered coal,0
+Freight,Rail,All,Electric,elect_td_trn,0.326987528
+Freight,Rail,All,FCEV,H2 wholesale dispensing,0
+Freight,Rail,All,Hybrid Liquids,refined liquids enduse,0
+Freight,Rail,All,Liquids,refined liquids enduse,0.094517011
+Passenger,HSR,All,Electric,elect_td_trn,0
+Passenger,Air International,All,BEV,elect_td_trn,0
+Passenger,Air International,All,Hydrogen,H2 wholesale dispensing,0
+Passenger,Air International,All,Liquids,refined liquids enduse,0.1887886
+Freight,Ship International,All,BEV,elect_td_trn,0
+Freight,Ship International,All,FCEV,H2 wholesale dispensing,0
+Freight,Ship International,All,Hybrid Liquids,refined liquids enduse,0
+Freight,Ship International,All,Liquids,refined liquids enduse,1.128710442
+Passenger,Rail,All,Electric,elect_td_trn,0.072231292
+Passenger,Rail,All,Liquids,refined liquids enduse,0.020932869

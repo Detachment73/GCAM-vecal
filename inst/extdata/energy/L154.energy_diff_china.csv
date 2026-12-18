@@ -1,0 +1,11 @@
+# File: L154.energy_diff_china.csv
+# Title: Difference between calculated and target China road transport energy by fuel
+# Source: calculated minus Prebuilt target
+# Units: EJ
+# Column types: ccnnn
+# ----------
+minicam.energy.input,fuel,calculated_value,target_value,difference
+H2 retail dispensing,hydrogen,0.0,0.0,0.0
+delivered gas,gas,1.552389880133068,1.11230392,0.440085960133068
+elect_td_trn,electricity,0.24214858362599137,0.16706326,0.07508532362599138
+refined liquids enduse,refined liquids,20.383848990477777,10.33674096,10.047108030477776

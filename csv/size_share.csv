@@ -1,0 +1,53 @@
+﻿# File: size_share.csv
+# Title: Size share of vehicle classes by technology
+# Units: Share
+# Column types: cccccn
+# ----------
+rev.mode,rev_size.class,mode,UCD_technology,minicam.energy.input,sub_share
+Bus,All,Light Bus,BEV,elect_td_trn,0.7
+Bus,All,Light Bus,FCEV,H2 retail dispensing,0.7
+Bus,All,Light Bus,Hybrid Liquids,refined liquids enduse,0
+Bus,All,Light Bus,Liquids,refined liquids enduse,0.37528548
+Bus,All,Light Bus,NG,delivered gas,0.200855479
+Bus,All,Heavy Bus,BEV,elect_td_trn,0.3
+Bus,All,Heavy Bus,FCEV,H2 retail dispensing,0.3
+Bus,All,Heavy Bus,Hybrid Liquids,refined liquids enduse,0
+Bus,All,Heavy Bus,Liquids,refined liquids enduse,0.62471452
+Bus,All,Heavy Bus,NG,delivered gas,0.799144521
+LDV_4W,Car,Subcompact Car,BEV,elect_td_trn,0.3
+LDV_4W,Car,Subcompact Car,FCEV,H2 retail dispensing,0.3
+LDV_4W,Car,Subcompact Car,Hybrid Liquids,refined liquids enduse,0.3
+LDV_4W,Car,Subcompact Car,Liquids,refined liquids enduse,0.375907249
+LDV_4W,Car,Subcompact Car,NG,delivered gas,0.3
+LDV_4W,Car,Compact Car,BEV,elect_td_trn,0.7
+LDV_4W,Car,Compact Car,FCEV,H2 retail dispensing,0.7
+LDV_4W,Car,Compact Car,Hybrid Liquids,refined liquids enduse,0.7
+LDV_4W,Car,Compact Car,Liquids,refined liquids enduse,0.624092751
+LDV_4W,Car,Compact Car,NG,delivered gas,0.7
+LDV_2W_3W,2W and 3W,Motorcycle (50-250cc),BEV,elect_td_trn,1
+LDV_2W_3W,2W and 3W,Motorcycle (50-250cc),LA-BEV,elect_td_trn,1
+LDV_2W_3W,2W and 3W,Motorcycle (50-250cc),Liquids,refined liquids enduse,0.985868187
+LDV_2W_3W,2W and 3W,Three-Wheeler,Liquids,refined liquids enduse,0.014131813
+LDV_2W_3W,2W and 3W,Three-Wheeler,BEV,elect_td_trn,0
+Truck,Light truck,3W Rural,Liquids,refined liquids enduse,0.331459092
+Truck,Light truck,3W Rural,NG,delivered gas,1
+Truck,Light truck,Truck (0-6t),Liquids,refined liquids enduse,0.668540908
+Truck,Light truck,Truck (0-6t),BEV,elect_td_trn,1
+Truck,Light truck,Truck (0-6t),FCEV,H2 retail dispensing,1
+Truck,Light truck,Truck (0-6t),Hybrid Liquids,refined liquids enduse,1
+Truck,Light truck,Truck (0-6t),NG,delivered gas,0
+Truck,Medium truck,Truck (6-14t),BEV,elect_td_trn,1
+Truck,Medium truck,Truck (6-14t),FCEV,H2 retail dispensing,1
+Truck,Medium truck,Truck (6-14t),Hybrid Liquids,refined liquids enduse,1
+Truck,Medium truck,Truck (6-14t),Liquids,refined liquids enduse,1
+Truck,Medium truck,Truck (6-14t),NG,delivered gas,1
+Truck,Heavy truck,Truck (>14t),BEV,elect_td_trn,1
+Truck,Heavy truck,Truck (>14t),FCEV,H2 retail dispensing,1
+Truck,Heavy truck,Truck (>14t),Hybrid Liquids,refined liquids enduse,1
+Truck,Heavy truck,Truck (>14t),NG,delivered gas,1
+Truck,Heavy truck,Truck (>14t),Liquids,refined liquids enduse,1
+LDV_4W,Large Car and Truck,Large Car and SUV,BEV,elect_td_trn,1
+LDV_4W,Large Car and Truck,Large Car and SUV,FCEV,H2 retail dispensing,1
+LDV_4W,Large Car and Truck,Large Car and SUV,Hybrid Liquids,refined liquids enduse,1
+LDV_4W,Large Car and Truck,Large Car and SUV,Liquids,refined liquids enduse,1
+LDV_4W,Large Car and Truck,Large Car and SUV,NG,delivered gas,1

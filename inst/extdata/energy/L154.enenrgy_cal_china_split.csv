@@ -1,0 +1,59 @@
+# File: L154.enenrgy_cal_china_split.csv
+# Title: China road transportation energy by detailed vehicle subtype
+# Source: split from L154.enenrgy_cal_china using size_share.csv shares
+# Units: EJ
+# Column types: ccccn
+# ----------
+rev.mode,rev_size.class,UCD_technology,minicam.energy.input,value
+Bus,Heavy Bus,BEV,elect_td_trn,0.02536013606680947
+Bus,Heavy Bus,FCEV,H2 retail dispensing,0.0
+Bus,Heavy Bus,Hybrid Liquids,refined liquids enduse,0.0
+Bus,Heavy Bus,Liquids,refined liquids enduse,0.4549723861063666
+Bus,Heavy Bus,NG,delivered gas,0.21748012443486048
+Bus,Light Bus,BEV,elect_td_trn,0.05917365082255543
+Bus,Light Bus,FCEV,H2 retail dispensing,0.0
+Bus,Light Bus,Hybrid Liquids,refined liquids enduse,0.0
+Bus,Light Bus,Liquids,refined liquids enduse,0.27331609053471834
+Bus,Light Bus,NG,delivered gas,0.05466104492799683
+LDV_2W_3W,Motorcycle (50-250cc),BEV,elect_td_trn,1.2973193082545715e-06
+LDV_2W_3W,Motorcycle (50-250cc),LA-BEV,elect_td_trn,0.0612088435633152
+LDV_2W_3W,Motorcycle (50-250cc),Liquids,refined liquids enduse,0.8071109672998344
+LDV_2W_3W,Three-Wheeler,BEV,elect_td_trn,0.0
+LDV_2W_3W,Three-Wheeler,Liquids,refined liquids enduse,0.01156943840011583
+LDV_4W,Compact Car,BEV,elect_td_trn,0.05243975419362301
+LDV_4W,Compact Car,FCEV,H2 retail dispensing,0.0
+LDV_4W,Compact Car,Hybrid Liquids,refined liquids enduse,0.0
+LDV_4W,Compact Car,Liquids,refined liquids enduse,6.014676344060137
+LDV_4W,Compact Car,NG,delivered gas,0.881274850908842
+LDV_4W,Large Car and SUV,BEV,elect_td_trn,0.0120600801940188
+LDV_4W,Large Car and SUV,FCEV,H2 retail dispensing,0.0
+LDV_4W,Large Car and SUV,Hybrid Liquids,refined liquids enduse,0.0
+LDV_4W,Large Car and SUV,Liquids,refined liquids enduse,1.7175501117283547
+LDV_4W,Large Car and SUV,NG,delivered gas,8.560362247313258e-07
+LDV_4W,Mini Car,BEV,elect_td_trn,0.000462374799374
+LDV_4W,Mini Car,FCEV,H2 retail dispensing,0.0
+LDV_4W,Mini Car,Hybrid Liquids,refined liquids enduse,0.0
+LDV_4W,Mini Car,Liquids,refined liquids enduse,0.0453235286927101
+LDV_4W,Mini Car,NG,delivered gas,0.0212507310223427
+LDV_4W,Subcompact Car,BEV,elect_td_trn,0.022474180368695577
+LDV_4W,Subcompact Car,FCEV,H2 retail dispensing,0.0
+LDV_4W,Subcompact Car,Hybrid Liquids,refined liquids enduse,0.0
+LDV_4W,Subcompact Car,Liquids,refined liquids enduse,3.622795545210593
+LDV_4W,Subcompact Car,NG,delivered gas,0.3776892218180751
+Truck,3W Rural,Liquids,refined liquids enduse,0.3443204756639742
+Truck,3W Rural,NG,delivered gas,3.3050984725839604e-05
+Truck,Truck (0-6t),BEV,elect_td_trn,0.0007230264909354
+Truck,Truck (0-6t),FCEV,H2 retail dispensing,0.0
+Truck,Truck (0-6t),Hybrid Liquids,refined liquids enduse,0.0
+Truck,Truck (0-6t),Liquids,refined liquids enduse,0.6944818500962563
+Truck,Truck (0-6t),NG,delivered gas,0.0
+Truck,Truck (6-14t),BEV,elect_td_trn,0.0001948563118256
+Truck,Truck (6-14t),FCEV,H2 retail dispensing,0.0
+Truck,Truck (6-14t),Hybrid Liquids,refined liquids enduse,0.0
+Truck,Truck (6-14t),Liquids,refined liquids enduse,0.2362827498989082
+Truck,Truck (6-14t),NG,delivered gas,0.0
+Truck,Truck (>14t),BEV,elect_td_trn,0.0080503834955302
+Truck,Truck (>14t),FCEV,H2 retail dispensing,0.0
+Truck,Truck (>14t),Hybrid Liquids,refined liquids enduse,0.0
+Truck,Truck (>14t),Liquids,refined liquids enduse,6.161449502785807
+Truck,Truck (>14t),NG,delivered gas,0.0

@@ -1,0 +1,15 @@
+﻿# File: fuel.csv
+# Title: UCD Fuel Types and Corresponding Fuel Categories
+# Units: NA
+# Column types: ccc
+# ----------
+UCD_technology,UCD_fuel,fuel
+BEV,Electricity,electricity
+Coal,Coal,coal
+Electric,Electricity,electricity
+FCEV,Hydrogen,hydrogen
+Hybrid Liquids,Liquids,refined liquids
+Hydrogen,Hydrogen,hydrogen
+LA-BEV,Electricity,electricity
+Liquids,Liquids,refined liquids
+NG,Natural Gas,gas

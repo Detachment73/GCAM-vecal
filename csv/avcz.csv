@@ -1,0 +1,13 @@
+﻿# File: avcz.csv
+# Title: avcz
+# Units: NA
+# Column types: ccc
+# ----------
+avcz,mode,size.class
+BusAll,Bus,All
+LDV_4WCar,LDV_4W,Car
+LDV_4WLarge Car and Truck,LDV_4W,Large Car and Truck
+LDV_4WMini Car,LDV_4W,Mini Car
+TruckHeavy truck,Truck,Heavy truck
+TruckLight truck,Truck,Light truck
+TruckMedium truck,Truck,Medium truck

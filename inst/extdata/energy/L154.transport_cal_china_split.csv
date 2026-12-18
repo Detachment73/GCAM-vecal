@@ -1,0 +1,82 @@
+# File: L154.transport_cal_china_split.csv
+# Title: China transportation energy by detailed vehicle subtype with UCD share
+# Source: combined road and non-road transport energy
+# Units: Unitless (share)
+# Column types: ccccccccnccc
+# ----------
+iso,UCD_sector,mode,size.class,UCD_technology,UCD_fuel,UCD_category,fuel,UCD_share,rev.mode,rev_size.class,sce
+chn,Passenger,Air Domestic,All,BEV,Electricity,trn_air,electricity,0.0,Air Domestic,All,CORE
+chn,Passenger,Air Domestic,All,Hydrogen,Hydrogen,trn_air,hydrogen,0.0,Air Domestic,All,CORE
+chn,Passenger,Air Domestic,All,Liquids,Liquids,trn_air,refined liquids,0.8651194784221072,Air Domestic,All,CORE
+chn,Passenger,Air International,All,BEV,Electricity,trn_air,electricity,0.0,Air International,All,CORE
+chn,Passenger,Air International,All,Hydrogen,Hydrogen,trn_air,hydrogen,0.0,Air International,All,CORE
+chn,Passenger,Air International,All,Liquids,Liquids,trn_air,refined liquids,0.13488052157789274,Air International,All,CORE
+chn,Passenger,Bus,Heavy Bus,BEV,Electricity,trn_road and rail,electricity,0.039540731136997506,Bus,All,CORE
+chn,Passenger,Bus,Light Bus,BEV,Electricity,trn_road and rail,electricity,0.09226170598632752,Bus,All,CORE
+chn,Passenger,Bus,Heavy Bus,FCEV,Hydrogen,trn_road and rail,hydrogen,0.0,Bus,All,CORE
+chn,Passenger,Bus,Light Bus,FCEV,Hydrogen,trn_road and rail,hydrogen,0.0,Bus,All,CORE
+chn,Passenger,Bus,Heavy Bus,Hybrid Liquids,Liquids,trn_road and rail,refined liquids,0.0,Bus,All,CORE
+chn,Passenger,Bus,Light Bus,Hybrid Liquids,Liquids,trn_road and rail,refined liquids,0.0,Bus,All,CORE
+chn,Passenger,Bus,Heavy Bus,Liquids,Liquids,trn_road and rail,refined liquids,0.022194534017043802,Bus,All,CORE
+chn,Passenger,Bus,Light Bus,Liquids,Liquids,trn_road and rail,refined liquids,0.013332948227236036,Bus,All,CORE
+chn,Passenger,Bus,Heavy Bus,NG,Natural Gas,trn_road and rail,gas,0.1400937530050238,Bus,All,CORE
+chn,Passenger,Bus,Light Bus,NG,Natural Gas,trn_road and rail,gas,0.035210900062883306,Bus,All,CORE
+chn,Passenger,HSR,All,Electric,Electricity,trn_road and rail,electricity,0.0,HSR,All,CORE
+chn,Passenger,LDV_2W,Motorcycle (50-250cc),BEV,Electricity,trn_road and rail,electricity,2.0227396979019135e-06,LDV_2W_3W,2W and 3W,CORE
+chn,Passenger,LDV_3W,Three-Wheeler,BEV,Electricity,trn_road and rail,electricity,0.0,LDV_2W_3W,2W and 3W,CORE
+chn,Passenger,LDV_2W,Motorcycle (50-250cc),LA-BEV,Electricity,trn_road and rail,electricity,0.09543491486668805,LDV_2W_3W,2W and 3W,CORE
+chn,Passenger,LDV_2W,Motorcycle (50-250cc),Liquids,Liquids,trn_road and rail,refined liquids,0.03937261329762851,LDV_2W_3W,2W and 3W,CORE
+chn,Passenger,LDV_3W,Three-Wheeler,Liquids,Liquids,trn_road and rail,refined liquids,0.0005643821514684899,LDV_2W_3W,2W and 3W,CORE
+chn,Passenger,LDV_4W,Compact Car,BEV,Electricity,trn_road and rail,electricity,0.08176242493328036,LDV_4W,Car,CORE
+chn,Passenger,LDV_4W,Subcompact Car,BEV,Electricity,trn_road and rail,electricity,0.035041039257120155,LDV_4W,Car,CORE
+chn,Passenger,LDV_4W,Compact Car,FCEV,Hydrogen,trn_road and rail,hydrogen,0.0,LDV_4W,Car,CORE
+chn,Passenger,LDV_4W,Subcompact Car,FCEV,Hydrogen,trn_road and rail,hydrogen,0.0,LDV_4W,Car,CORE
+chn,Passenger,LDV_4W,Compact Car,Hybrid Liquids,Liquids,trn_road and rail,refined liquids,0.0,LDV_4W,Car,CORE
+chn,Passenger,LDV_4W,Subcompact Car,Hybrid Liquids,Liquids,trn_road and rail,refined liquids,0.0,LDV_4W,Car,CORE
+chn,Passenger,LDV_4W,Compact Car,Liquids,Liquids,trn_road and rail,refined liquids,0.2934088810579868,LDV_4W,Car,CORE
+chn,Passenger,LDV_4W,Subcompact Car,Liquids,Liquids,trn_road and rail,refined liquids,0.17672777825723543,LDV_4W,Car,CORE
+chn,Passenger,LDV_4W,Compact Car,NG,Natural Gas,trn_road and rail,gas,0.5676891238387234,LDV_4W,Car,CORE
+chn,Passenger,LDV_4W,Subcompact Car,NG,Natural Gas,trn_road and rail,gas,0.2432953387880243,LDV_4W,Car,CORE
+chn,Passenger,LDV_4W,Large Car and SUV,BEV,Electricity,trn_road and rail,electricity,0.018803699916517043,LDV_4W,Large Car and Truck,CORE
+chn,Passenger,LDV_4W,Large Car and SUV,FCEV,Hydrogen,trn_road and rail,hydrogen,0.0,LDV_4W,Large Car and Truck,CORE
+chn,Passenger,LDV_4W,Large Car and SUV,Hybrid Liquids,Liquids,trn_road and rail,refined liquids,0.0,LDV_4W,Large Car and Truck,CORE
+chn,Passenger,LDV_4W,Large Car and SUV,Liquids,Liquids,trn_road and rail,refined liquids,0.08378579787437988,LDV_4W,Large Car and Truck,CORE
+chn,Passenger,LDV_4W,Large Car and SUV,NG,Natural Gas,trn_road and rail,gas,5.514312066102545e-07,LDV_4W,Large Car and Truck,CORE
+chn,Passenger,LDV_4W,Mini Car,BEV,Electricity,trn_road and rail,electricity,0.0007209203285978511,LDV_4W,Mini Car,CORE
+chn,Passenger,LDV_4W,Mini Car,FCEV,Hydrogen,trn_road and rail,hydrogen,0.0,LDV_4W,Mini Car,CORE
+chn,Passenger,LDV_4W,Mini Car,Hybrid Liquids,Liquids,trn_road and rail,refined liquids,0.0,LDV_4W,Mini Car,CORE
+chn,Passenger,LDV_4W,Mini Car,Liquids,Liquids,trn_road and rail,refined liquids,0.002210979457350277,LDV_4W,Mini Car,CORE
+chn,Passenger,LDV_4W,Mini Car,NG,Natural Gas,trn_road and rail,gas,0.013689042484946585,LDV_4W,Mini Car,CORE
+chn,Freight,Rail,All,BEV,Electricity,trn_road and rail,electricity,0.0,Rail,All,CORE
+chn,Freight,Rail,All,Coal,Coal,trn_road and rail,coal,0.0,Rail,All,CORE
+chn,Freight,Rail,All,Electric,Electricity,trn_road and rail,electricity,0.5098287286684132,Rail,All,CORE
+chn,Passenger,Rail,All,Electric,Electricity,trn_road and rail,electricity,0.112620771794198,Rail,All,CORE
+chn,Freight,Rail,All,FCEV,Hydrogen,trn_road and rail,hydrogen,0.0,Rail,All,CORE
+chn,Freight,Rail,All,Hybrid Liquids,Liquids,trn_road and rail,refined liquids,0.0,Rail,All,CORE
+chn,Freight,Rail,All,Liquids,Liquids,trn_road and rail,refined liquids,0.0046107435965099955,Rail,All,CORE
+chn,Passenger,Rail,All,Liquids,Liquids,trn_road and rail,refined liquids,0.0010211504857927914,Rail,All,CORE
+chn,Freight,Ship Domestic,All,BEV,Electricity,trn_domestic ship,electricity,0.0,Ship Domestic,All,CORE
+chn,Freight,Ship Domestic,All,FCEV,Hydrogen,trn_domestic ship,hydrogen,0.0,Ship Domestic,All,CORE
+chn,Freight,Ship Domestic,All,Hybrid Liquids,Liquids,trn_domestic ship,refined liquids,0.0,Ship Domestic,All,CORE
+chn,Freight,Ship Domestic,All,Liquids,Liquids,trn_domestic ship,refined liquids,1.0,Ship Domestic,All,CORE
+chn,Freight,Ship International,All,BEV,Electricity,trn_international ship,electricity,0.0,Ship International,All,CORE
+chn,Freight,Ship International,All,FCEV,Hydrogen,trn_international ship,hydrogen,0.0,Ship International,All,CORE
+chn,Freight,Ship International,All,Hybrid Liquids,Liquids,trn_international ship,refined liquids,0.0,Ship International,All,CORE
+chn,Freight,Ship International,All,Liquids,Liquids,trn_international ship,refined liquids,1.0,Ship International,All,CORE
+chn,Freight,Truck,Truck (>14t),BEV,Electricity,trn_road and rail,electricity,0.01255190620854303,Truck,Heavy truck,CORE
+chn,Freight,Truck,Truck (>14t),FCEV,Hydrogen,trn_road and rail,hydrogen,0.0,Truck,Heavy truck,CORE
+chn,Freight,Truck,Truck (>14t),Hybrid Liquids,Liquids,trn_road and rail,refined liquids,0.0,Truck,Heavy truck,CORE
+chn,Freight,Truck,Truck (>14t),Liquids,Liquids,trn_road and rail,refined liquids,0.30056879221656047,Truck,Heavy truck,CORE
+chn,Freight,Truck,Truck (>14t),NG,Natural Gas,trn_road and rail,gas,0.0,Truck,Heavy truck,CORE
+chn,Freight,Truck,Truck (0-6t),BEV,Electricity,trn_road and rail,electricity,0.0011273202954308976,Truck,Light truck,CORE
+chn,Freight,Truck,Truck (0-6t),FCEV,Hydrogen,trn_road and rail,hydrogen,0.0,Truck,Light truck,CORE
+chn,Freight,Truck,Truck (0-6t),Hybrid Liquids,Liquids,trn_road and rail,refined liquids,0.0,Truck,Light truck,CORE
+chn,Freight,Truck,3W Rural,Liquids,Liquids,trn_road and rail,refined liquids,0.016796695235262414,Truck,Light truck,CORE
+chn,Freight,Truck,Truck (0-6t),Liquids,Liquids,trn_road and rail,refined liquids,0.03387832210673408,Truck,Light truck,CORE
+chn,Freight,Truck,3W Rural,NG,Natural Gas,trn_road and rail,gas,2.1290389192054345e-05,Truck,Light truck,CORE
+chn,Freight,Truck,Truck (0-6t),NG,Natural Gas,trn_road and rail,gas,0.0,Truck,Light truck,CORE
+chn,Freight,Truck,Truck (6-14t),BEV,Electricity,trn_road and rail,electricity,0.00030381386818845743,Truck,Medium truck,CORE
+chn,Freight,Truck,Truck (6-14t),FCEV,Hydrogen,trn_road and rail,hydrogen,0.0,Truck,Medium truck,CORE
+chn,Freight,Truck,Truck (6-14t),Hybrid Liquids,Liquids,trn_road and rail,refined liquids,0.0,Truck,Medium truck,CORE
+chn,Freight,Truck,Truck (6-14t),Liquids,Liquids,trn_road and rail,refined liquids,0.011526382018811026,Truck,Medium truck,CORE
+chn,Freight,Truck,Truck (6-14t),NG,Natural Gas,trn_road and rail,gas,0.0,Truck,Medium truck,CORE
